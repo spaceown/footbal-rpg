@@ -1,0 +1,27 @@
+{
+  "name": "football-discord-bot",
+  "version": "1.0.0",
+  "description": "Football-themed Discord bot",
+  "author": {
+    "name": "spaceown"
+  },
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "pm2 start ecosystem.config.js",
+    "dev": "nodemon --watch src --ext ts,json --exec ts-node src/index.ts"
+  },
+  "dependencies": {
+    "discord.js": "^14.26.3",
+    "dotenv": "^16.4.5",
+    "ioredis": "^5.4.1",
+    "mongoose": "^8.3.2",
+    "pm2": "^5.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.12.7",
+    "nodemon": "^3.1.14",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.5"
+  }
+}
